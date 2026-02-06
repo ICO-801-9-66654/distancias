@@ -1,0 +1,21 @@
+{% macro input_num(name, label, step="any", placeholder="") %}
+  <div class="field">
+    <label for="{{ name }}">{{ label }}</label>
+    <input
+      type="number"
+      id="{{ name }}"
+      name="{{ name }}"
+      step="{{ step }}"
+      required
+      placeholder="{{ placeholder }}"
+    />
+  </div>
+{% endmacro %}
+
+{% macro lista_pasos(pasos) %}
+  <ol class="pasos">
+    {% for p in pasos %}
+      <li>{{ p }}</li>
+    {% endfor %}
+  </ol>
+{% endmacro %}

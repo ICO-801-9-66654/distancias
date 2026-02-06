@@ -1,0 +1,16 @@
+{% extends "basef.html" %}
+{% from "macros.html" import lista_pasos %}
+
+{% block title %}Resultado | Distancias{% endblock %}
+
+{% block content %}
+  <section class="card">
+    <h2>Resultado</h2>
+    <p><strong>Punto 1:</strong> ({{ x1 }}, {{ y1 }})</p>
+    <p><strong>Punto 2:</strong> ({{ x2 }}, {{ y2 }})</p>
+    <hr>
+    <p><strong>Distancia:</strong> {{ d }}</p>
+
+    <a class="link" href="{{ url_for('index') }}">← Volver</a>
+  </section>
+{% endblock %}
